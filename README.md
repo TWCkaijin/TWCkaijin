@@ -1,7 +1,7 @@
 
 # Kai's Profile
-
 ## Who Am I
+
 
 - A student in NSYSU major in CSE
 - Currently 21 years old
@@ -9,7 +9,11 @@
 
 ## What I have done
 
-- Author of published paper  "Index-Encoded Differential Evolution Hyper-heyristic"
+### Research
+- Main contributer of published paper "A Task Awared Rank-based trained Large Language Model Surrogate for Cross Task Neural Architecture Search"
+- Main contributer of published paper  "Index-Encoded Differential Evolution Hyper-heyristic"
+
+### Application
 - Contributing to NSYSU AP (School affair apps)
 - Contributing to NSYSU AILab
 - Contributing to NSYSU Course Select Helper (web)
@@ -18,11 +22,13 @@
 - NSYSU Code Club 24' President
 - AIGO 2023 Advance & innovate image detection 2nd place
 
+
 ## What am I doing
 
-- Trainging a project group to contribute NSYSU Course Select Helper
-- Having research on Neural Architecture Search (NAS) field
+- Establishing a project group to contribute NSYSU Course Select Helper project
+- Researching on Neural Architecture Search (NAS) field
 - Joining NSYSU AILab since 2025
+- 
 
 ## What can I do
 
