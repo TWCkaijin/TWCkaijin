@@ -1,0 +1,50 @@
+name: Profile contribution snake
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 20 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-snake.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Render light and dark contribution calendars
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            snake-images/snake.svg?color_snake=#6D28D9&color_dots=#EFF3F8,#C4B5FD,#A78BFA,#7C3AED,#4338CA
+            snake-images/snake-dark.svg?color_snake=#F472B6&color_dots=#202635,#373268,#554498,#8461C8,#C4B5FD
+
+      - name: Publish SVGs to the profile-snake branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          mv snake-images "$RUNNER_TEMP/profile-snake-images"
+          if git ls-remote --exit-code --heads origin refs/heads/profile-snake; then
+            git fetch --depth=1 origin refs/heads/profile-snake
+            git switch -c profile-snake FETCH_HEAD
+          else
+            git switch --orphan profile-snake
+          fi
+          cp "$RUNNER_TEMP/profile-snake-images/"*.svg .
+          git add -- snake.svg snake-dark.svg
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh contribution snake'
+            git push origin HEAD:refs/heads/profile-snake
+          fi
