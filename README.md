@@ -4,7 +4,7 @@
 
 
 - A student in NSYSU major in CSE
-- Pre-mastering in NSYSU. 
+- Pre-mastering in NSYSU AI LAB
 - Currently 21 years old
 
 ## What I have done
