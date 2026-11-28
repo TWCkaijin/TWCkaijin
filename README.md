@@ -4,20 +4,29 @@
 
 
 - A student in NSYSU major in CSE
+- Pre-mastering in NSYSU. 
 - Currently 21 years old
-- Love coding but hate having test. I love to dealing with projects
 
 ## What I have done
 
-### Research
-- Main contributer of published paper "A Task Awared Rank-based trained Large Language Model Surrogate for Cross Task Neural Architecture Search"
-- Main contributer of published paper  "Index-Encoded Differential Evolution Hyper-heyristic"
+### Publications
+- CoDA-NAS: CoDA-NAS: Pattern Knowledge-Based Cross-Task Neural Architecture Search with LLM Agents
+    > Hao-Qun Huang\*, __Kai-Chun Wu\*__, Hsin-Yu Wang, and Chun-Wei Tsai*, "CoDA-NAS: Pattern Knowledge-Based Cross-Task Neural Architecture Search with LLM Agents," The Workshop for Research on Agent Language Models (REALM) at the Conference on Empirical Methods in Natural Language Processing (EMNLP), 2026. (* Equal contribution)
+- RLMS: "A Task Awared Rank-based trained Large Language Model Surrogate for Cross Task Neural Architecture Search"
+    > __Wu, Kai-Chun__, Hao-Kai Huang, Hsin-Yu Wang and Chun-Wei Tsai. “A Task-Aware Rank-Based Trained LLM Surrogate for Cross-Task Neural Architecture Search.” 2026 International Joint Conference on Neural Networks (IJCNN) (2026): 1-6.
+- IEDE-HH: "Index-Encoded Differential Evolution Hyper-heyristic"
+    > Hao-Qun Huang, Hsin-Yu Wang, __Kai-Chun Wu__, and Chun-Wei Tsai*, "An Effective Index-Encoded DE-based Hyper-Heuristic for Single-Objective Optimization," International Conference on Intelligent Computing and its Emerging Applications (ICEA 2025), 2025. 
 
-### Application
+### Research
+- Lab (Fine Grained Research): Single Objective Optimization, Surrogate Assisted Optimization (SAO), Cooperative Agents, Neural Architecture Search (NAS), 
+- Community (Latest Technology): Agentic Frameworks and Applications, Cooperative Agents.
+- Industry (Stable, Responsible, and Eco): Agentic Frameworks and Applications
+
+### Experiences
 - Contributing to NSYSU AP (School affair apps)
-- Contributing to NSYSU AILab
-- Contributing to NSYSU Course Select Helper (web)
-- NSYSU CSE English program Junior
+- Contributing to NSYSU Course Selection Helper (web)
+- Google Developer Group on Campus NSYSU 26' Organizer
+- Google Developer Group on Campus NSYSU 25' Organizer
 - Google Developer Group on Campus NSYSU 24' Organizer
 - NSYSU Code Club 24' President
 - AIGO 2023 Advance & innovate image detection 2nd place
@@ -25,10 +34,9 @@
 
 ## What am I doing
 
-- Establishing a project group to contribute NSYSU Course Select Helper project
-- Researching on Neural Architecture Search (NAS) field
+- Helping NSYSU school affair systems for transformation.
+- Building Pingtung government build the anti-harassment AI chatbot.
 - Joining NSYSU AILab since 2025
-- 
 
 ## What can I do
 
@@ -36,9 +44,8 @@
 - Nodejs, FastAPI, Flask Server
 - Firebase DB/rDB, storage, function, hosting, Auth
 - GCP vertax AI/ Gemini API, VM, App Engine
-- Retrival Augmented Generation/ Cache Augmented Generation
-- Pytorch, Tensorflow, Sklearn, Statsmodels
-- Deep learning (Especially on LLM and CNN)
+- Agentic frameworks
+- Pytorch, Tensorflow, Sklearn
 
 ### Tech Stack
 
